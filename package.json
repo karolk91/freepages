@@ -1,0 +1,25 @@
+{
+  "name": "remarksite-ext",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "scripts": {
+    "build:chrome": "node build.mjs chrome",
+    "build:firefox": "node build.mjs firefox",
+    "dev": "vite build --watch",
+    "upload": "node cli.mjs"
+  },
+  "devDependencies": {
+    "@types/chrome": "^0.0.269",
+    "typescript": "^5.6.3",
+    "vite": "^5.4.10"
+  },
+  "dependencies": {
+    "@polkadot-api/descriptors": "file:.papi/descriptors",
+    "@polkadot/keyring": "^13.5.7",
+    "@polkadot/util": "^13.5.7",
+    "@polkadot/util-crypto": "^13.5.7",
+    "polkadot-api": "^1.19.1",
+    "webextension-polyfill": "^0.12.0"
+  }
+}

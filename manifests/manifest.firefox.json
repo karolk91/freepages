@@ -1,0 +1,29 @@
+{
+  "manifest_version": 3,
+  "name": "FreePages PoC",
+  "version": "0.1.0",
+  "description": "Render HTML from blockchain via smoldot (Firefox).",
+  "action": { "default_title": "FreePages" },
+  "background": {
+    "scripts": ["bg.js"],
+    "type": "module"
+  },
+  "permissions": ["storage"],
+  "host_permissions": [],
+  "content_security_policy": {
+    "extension_pages": "script-src 'self' 'wasm-unsafe-eval'; object-src 'self'; connect-src 'self' ws://*:* wss://*:*;"
+  },
+  "web_accessible_resources": [
+    {
+      "resources": ["chains/*.json", "viewer.html", "viewer.js"],
+      "matches": ["<all_urls>"]
+    }
+  ],
+  "protocol_handlers": [
+    {
+      "protocol": "web+polkadot",
+      "name": "FreePages Viewer",
+      "uriTemplate": "viewer.html#%s"
+    }
+  ]
+}

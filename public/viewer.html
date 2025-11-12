@@ -1,0 +1,31 @@
+<!doctype html>
+<html>
+  <head>
+    <meta charset="utf-8"/>
+    <title>FreePages loader</title>
+    <!-- CSP temporarily disabled to allow insecure WebSocket connections for local development -->
+    <!-- <meta http-equiv="Content-Security-Policy"
+          content="default-src 'self'; script-src 'self'; style-src 'unsafe-inline' 'self'; object-src 'none'; connect-src 'self' ws://localhost:* ws://127.0.0.1:* wss://*"> -->
+    <style>
+      html, body { margin:0; padding:0; background:#0b0b0c; color:#eee; font:14px/1.45 system-ui,sans-serif; height:100%; }
+      #app { max-width: 1000px; margin: 24px auto; padding: 16px; }
+      #app.fullscreen { max-width: none; margin: 0; padding: 0; height: 100%; }
+      .muted { opacity:.7 }
+      iframe { width:100%; height:72vh; border:1px solid #333; border-radius:12px; background:#fff }
+      .fullscreen iframe { height:100vh; border:none; border-radius:0; }
+      .fullscreen #header { display: none; }
+      code { background:#222; padding:2px 6px; border-radius:6px }
+    </style>
+  </head>
+  <body>
+    <div id="app">
+      <div id="header">
+        <h1>FreePages Loader</h1>
+        <div id="status">Starting…</div>
+        <hr/>
+      </div>
+      <iframe id="frame" sandbox="allow-same-origin allow-scripts"></iframe>
+    </div>
+    <script type="module" src="/viewer.js"></script>
+  </body>
+</html>
