@@ -1,4 +1,4 @@
-# RemarkSite - Blockchain HTML Renderer
+# FreePages - Blockchain HTML Renderer
 
 A Firefox/Chrome extension that connects to Polkadot networks using Smoldot light client and renders HTML pages stored in `system.remark` extrinsics.
 
